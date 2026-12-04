@@ -1,0 +1,32 @@
+Priority inheritance: DISABLED
+
+[    0.44 ms] LOW acquired mutex (priority = 15)
+[  100.33 ms] HIGH attempted to acquire mutex
+[  200.39 ms] MEDIUM started work
+[  450.39 ms] MEDIUM finished work
+[  600.57 ms] LOW about to unlock (priority = 15)
+[  600.59 ms] HIGH acquired mutex
+[  650.59 ms] HIGH released mutex
+
+LOW restored priority = 15
+LOW-priority thread mutex hold time: 600.13 ms
+HIGH-priority thread mutex wait time: 500.26 ms
+
+
+
+Priority inheritance: ENABLED
+
+[    0.09 ms] LOW acquired mutex (priority = 15)
+[  100.05 ms] HIGH attempted to acquire mutex
+[  350.19 ms] LOW about to unlock (priority = 35)
+[  350.21 ms] HIGH acquired mutex
+[  400.21 ms] HIGH released mutex
+[  400.27 ms] MEDIUM started work
+[  650.28 ms] MEDIUM finished work
+
+LOW restored priority = 15
+LOW-priority thread mutex hold time: 350.10 ms
+HIGH-priority thread mutex wait time: 250.16 ms
+
+
+

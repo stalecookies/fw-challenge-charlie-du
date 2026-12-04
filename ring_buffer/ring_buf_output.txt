@@ -1,0 +1,56 @@
+TEST PASSED: Invalid buffer capacities rejected
+
+TEST PASSED: Initialize SPSC ring buffer
+Capacity: 16
+Used space: 0
+Free space: 15
+
+TEST PASSED: All atomic pointers are lock-free
+
+TEST PASSED: Push 10 into ring buffer
+Write pointer is at index 1
+Read pointer is at index 0
+Used space: 1
+Free space: 14
+TEST PASSED: Push 20 into ring buffer
+Write pointer is at index 2
+Read pointer is at index 0
+Used space: 2
+Free space: 13
+
+TEST PASSED: Pop 10 from ring buffer
+Write pointer is at index 2
+Read pointer is at index 1
+Used space: 1
+Free space: 14
+
+TEST PASSED: Pop 20 from ring buffer
+TEST PASSED: FIFO property verified
+Write pointer is at index 2
+Read pointer is at index 2
+Used space: 0
+Free space: 15
+
+TEST PASSED: Popping from empty buffer
+Write pointer is at index 2
+Read pointer is at index 2
+Used space: 0
+Free space: 15
+
+TEST PASSED: Ring buffer populated
+Used space: 15
+Free space: 0
+TEST PASSED: Write pointer wraparound
+Write pointer is at index 1
+Read pointer is at index 2
+
+TEST PASSED: Pushing into full buffer
+
+TEST PASSED: Ring buffer emptied
+Used space: 0
+Free space: 15
+TEST PASSED: Read pointer wraparound
+Write pointer is at index 1
+Read pointer is at index 1
+
+TEST PASSED: 10000 repeated push and pop test
